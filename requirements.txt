@@ -1,0 +1,11 @@
+# Study Focus Tracker — Python dependencies
+# Install all with:  pip install -r requirements.txt
+
+opencv-python>=4.8
+mediapipe>=0.10
+numpy>=1.24
+scipy>=1.11
+matplotlib>=3.7
+
+# Optional: for audio alerts on non-Windows systems
+# pygame>=2.5
